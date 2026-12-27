@@ -5,7 +5,7 @@
 
 - **Track:** Optimization & Decision Science
 - **Entrant:** Solo
-- **Source code (public, no access request needed):** REPO_URL_PLACEHOLDER
+- **Source code (public, no access request needed):** https://github.com/DevFuel01/naijasme-optimizer
 - **Software:** Python 3.11+ (tested on 3.14.0), NumPy 2.4.2, SciPy 1.17.0 (HiGHS MILP solver), Pandas 3.1.1. All free and open source.
 - **Random seed:** 42 (NumPy PCG64) for the dataset and all Monte Carlo runs.
 

@@ -8,6 +8,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from fpdf import FPDF
@@ -261,12 +262,11 @@ def build_pdf(repo_url: str = "") -> Path:
     sc = json.loads((OUTPUTS / "scenarios_expected.json").read_text(encoding="utf-8"))
     val = json.loads((OUTPUTS / "validation_report.json").read_text(encoding="utf-8"))
 
-    # Read repo line from SUBMISSION.md if present and not placeholder
+    # Read repo URL from SUBMISSION.md if present and not placeholder
     if not repo_url and SUBMISSION_MD.exists():
-        for line in SUBMISSION_MD.read_text(encoding="utf-8").splitlines():
-            if "http" in line and "github.com" in line.lower():
-                repo_url = line.split(":", 1)[-1].strip()
-                break
+        m_url = re.search(r"https?://github\.com/[^\s)>]+", SUBMISSION_MD.read_text(encoding="utf-8"))
+        if m_url:
+            repo_url = m_url.group(0)
 
     m = opt["optimization"]["metrics"]
     b = opt["baseline"]["metrics"]
@@ -295,10 +295,10 @@ def build_pdf(repo_url: str = "") -> Path:
     pdf.set_text_color(147, 197, 253)
     pdf.cell(0, 5, "Track: Optimization & Decision Science  |  Entrant: Solo  |  Global Mathematical Modeling & Innovation Challenge")
     pdf.set_xy(16, 35.5)
-    pdf.set_font("Helvetica", "", 7.9)
+    pdf.set_font("Helvetica", "", 7.7)
     pdf.set_text_color(226, 232, 240)
     repo_disp = repo_url if repo_url else "Public GitHub repo URL on Devpost page"
-    pdf.cell(178, 5, _ascii(f"Code & Data: {repo_disp}  |  Python 3.14 / SciPy 1.17 HiGHS  |  Seed = 42"))
+    pdf.cell(178, 5, _ascii(f"Code: {repo_disp}  |  Python 3.14 / SciPy 1.17 HiGHS  |  Seed = 42"))
     pdf.set_y(46)
 
     # 1. Decision & Headline Result
