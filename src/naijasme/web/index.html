@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NaijaSME Optimizer — Mathematical Decision Intelligence</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C1E42'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23FFFFFF'%3ENS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Persistent 20-Module Institutional Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark" id="brandLogoMark" aria-hidden="true">NS</div>
+        <div class="brand-text">
+          <div class="brand-title">NaijaSME Optimizer</div>
+          <div class="brand-sub">Decision Intelligence</div>
+        </div>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-group-label">Overview &amp; Monitoring</div>
+        <button class="nav-item active" data-page="landing"><span class="nav-code">00</span><span>Platform Overview</span></button>
+        <button class="nav-item" data-page="dashboard"><span class="nav-code">01</span><span>Executive Dashboard</span></button>
+        <button class="nav-item" data-page="monitoring"><span class="nav-code">13</span><span>Inventory Monitoring</span></button>
+
+        <div class="nav-group-label">Operations &amp; Data</div>
+        <button class="nav-item" data-page="business"><span class="nav-code">02</span><span>Business Profile &amp; Settings</span></button>
+        <button class="nav-item" data-page="products"><span class="nav-code">03</span><span>Product &amp; Inventory Mgmt</span></button>
+        <button class="nav-item" data-page="suppliers"><span class="nav-code">04</span><span>Supplier Management</span></button>
+        <button class="nav-item" data-page="data_mgmt"><span class="nav-code">18</span><span>Data Management</span></button>
+
+        <div class="nav-group-label">Forecasting &amp; Math</div>
+        <button class="nav-item" data-page="forecasting"><span class="nav-code">05</span><span>Demand Forecasting</span></button>
+        <button class="nav-item" data-page="calculator"><span class="nav-code">06</span><span>Mathematical Calculator</span></button>
+
+        <div class="nav-group-label">Optimization &amp; Risk Labs</div>
+        <button class="nav-item" data-page="optimizer"><span class="nav-code">07</span><span>Optimization Engine</span></button>
+        <button class="nav-item" data-page="capital"><span class="nav-code">08</span><span>Capital Allocation</span></button>
+        <button class="nav-item" data-page="scenarios"><span class="nav-code">09</span><span>Scenario Laboratory</span></button>
+        <button class="nav-item" data-page="sensitivity"><span class="nav-code">10</span><span>Sensitivity Analysis</span></button>
+        <button class="nav-item" data-page="montecarlo"><span class="nav-code">11</span><span>Monte Carlo Simulation</span></button>
+        <button class="nav-item" data-page="baseline"><span class="nav-code">12</span><span>Baseline Comparison</span></button>
+        <button class="nav-item" data-page="financial"><span class="nav-code">14</span><span>Cost &amp; Financial Analysis</span></button>
+
+        <div class="nav-group-label">Governance &amp; Research</div>
+        <button class="nav-item" data-page="validation"><span class="nav-code">15</span><span>Validation Center</span></button>
+        <button class="nav-item" data-page="research"><span class="nav-code">16</span><span>Research &amp; Methodology</span></button>
+        <button class="nav-item" data-page="reports"><span class="nav-code">17</span><span>Reports &amp; Exports</span></button>
+        <button class="nav-item" data-page="users"><span class="nav-code">19</span><span>User &amp; Access Mgmt</span></button>
+        <button class="nav-item" data-page="sysadmin"><span class="nav-code">20</span><span>System Administration</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-meta">
+          <span class="status-dot" id="apiHealthDot"></span>
+          <span id="apiHealthText">Connecting to API...</span>
+        </div>
+        <a class="sidebar-docs-link" href="/docs" target="_blank" rel="noopener">OpenAPI Docs (/docs) &nearr;</a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+          <div>
+            <h1 class="page-heading" id="topbarTitle">NaijaSME Optimizer</h1>
+            <p class="page-subtitle" id="topbarSubtitle">Make Every Naira Count. Optimize Every Decision.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <label style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text-secondary);">
+            <span>Role:</span>
+            <select id="demoRoleSwitcher" aria-label="Active RBAC Demo Role" style="padding:4px 8px;border:1px solid var(--border-strong);border-radius:6px;font-size:12px;background:#fff;color:var(--navy-900);font-weight:600;">
+              <option value="business_owner">Business Owner</option>
+              <option value="admin">Administrator</option>
+              <option value="inventory_manager">Inventory Manager</option>
+              <option value="purchasing_manager">Purchasing Manager</option>
+              <option value="analyst">OR Analyst</option>
+              <option value="viewer">Read-Only Viewer (Guest)</option>
+            </select>
+          </label>
+          <span class="pill pill-neutral" id="workspaceSummaryPill">Loading workspace...</span>
+          <button class="btn btn-outline btn-sm" id="globalResetSampleBtn" title="Restore default seed=42 synthetic Nigerian SME dataset">
+            Reset Sample Data
+          </button>
+        </div>
+      </header>
+
+      <div class="synthetic-banner">
+        <strong>Mathematical Decision Intelligence:</strong> Every calculation, forecast, stock classification, and purchasing plan is backed by verifiable mathematics (SciPy HiGHS MILP, walk-forward baseline testing, and an 8-point pure-NumPy verifier). Default data is clearly labeled synthetic illustrative NGN data (seed = 42).
+      </div>
+
+      <main class="content-container" id="mainContent">
+        <div class="loading-state">Initializing mathematical engine...</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Extended Product Add/Edit Modal (All 27 Fields) -->
+  <div class="modal-backdrop hidden" id="productModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal-card" style="max-width:920px;">
+      <div class="modal-header">
+        <h2 id="productModalTitle">Add Product</h2>
+        <button class="modal-close" id="productModalClose" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="productForm" class="modal-body">
+        <div class="form-grid-3">
+          <label class="field"><span>Product SKU / ID</span><input type="text" name="product_id" required placeholder="SKU-006" /></label>
+          <label class="field"><span>Product Name</span><input type="text" name="product_name" required placeholder="Beans (1kg)" /></label>
+          <label class="field"><span>Barcode</span><input type="text" name="barcode" placeholder="6151100006065" /></label>
+          <label class="field"><span>Category</span><input type="text" name="category" value="Grains &amp; Staples" /></label>
+          <label class="field"><span>Brand</span><input type="text" name="brand" value="House Brand" /></label>
+          <label class="field"><span>Unit of Measurement</span><input type="text" name="unit_of_measurement" value="1kg Pack" /></label>
+          <label class="field"><span>Status</span>
+            <select name="product_status">
+              <option value="active">Active</option>
+              <option value="inactive">Inactive</option>
+              <option value="discontinued">Discontinued</option>
+            </select>
+          </label>
+          <label class="field"><span>Supplier ID</span><input type="text" name="supplier_id" placeholder="SUP-LAG-01" /></label>
+          <label class="field"><span>Supplier Name</span><input type="text" name="supplier_name" value="Regional Wholesale Distributor" /></label>
+          <label class="field"><span>Purchase Price c[i] (NGN)</span><input type="number" step="0.01" min="0" name="unit_cost" required /></label>
+          <label class="field"><span>Selling Price r[i] (NGN)</span><input type="number" step="0.01" min="0" name="retail_price" /></label>
+          <label class="field"><span>Shortage Penalty p[i] (NGN)</span><input type="number" step="0.01" min="0" name="shortage_penalty" required /></label>
+          <label class="field"><span>Current Inventory (units)</span><input type="number" step="1" min="0" name="current_inventory" required /></label>
+          <label class="field"><span>Initial Inventory I_0</span><input type="number" step="1" min="0" name="initial_inventory" required /></label>
+          <label class="field"><span>Min / Max Stock (Min)</span><input type="number" step="1" min="0" name="min_inventory" placeholder="Optional" /></label>
+          <label class="field"><span>Maximum Inventory</span><input type="number" step="1" min="0" name="max_inventory" placeholder="Optional" /></label>
+          <label class="field"><span>Avg Daily Demand d</span><input type="number" step="0.1" min="0" name="avg_daily_demand" required /></label>
+          <label class="field"><span>Daily Demand Std &sigma;_d</span><input type="number" step="0.1" min="0" name="daily_demand_std" required /></label>
+          <label class="field"><span>Annual Demand D</span><input type="number" step="1" min="0" name="annual_demand" /></label>
+          <label class="field"><span>Fixed Order Cost K[i] (NGN)</span><input type="number" step="0.01" min="0" name="fixed_order_cost" required /></label>
+          <label class="field"><span>Annual Holding H[i] (NGN/yr)</span><input type="number" step="0.01" min="0.01" name="annual_holding_cost" required /></label>
+          <label class="field"><span>Period Holding h[i] (NGN/per)</span><input type="number" step="0.0001" min="0" name="holding_cost_per_period" required /></label>
+          <label class="field"><span>Lead Time L[i] (days)</span><input type="number" step="0.1" min="0" name="lead_time_days" required /></label>
+          <label class="field"><span>Lead Time Std &sigma;_L (days)</span><input type="number" step="0.1" min="0" name="lead_time_std" /></label>
+          <label class="field"><span>Storage Vol v[i] (m&sup3;/u)</span><input type="number" step="0.0001" min="0" name="storage_volume" required /></label>
+          <label class="field"><span>MOQ (units)</span><input type="number" step="1" min="0" name="moq" required /></label>
+          <label class="field"><span>Max Supplier Qty M[i]</span><input type="number" step="1" min="0" name="max_supplier_qty" required /></label>
+          <label class="field"><span>Expiration Date (optional)</span><input type="date" name="expiration_date" /></label>
+          <label class="field"><span>Location ID</span><input type="text" name="location_id" value="LOC-MAIN" /></label>
+          <label class="field"><span>Product Image URL (opt.)</span><input type="text" name="image_url" placeholder="https://..." /></label>
+        </div>
+        <label class="field" style="margin-top:12px;">
+          <span>Product Description</span>
+          <input type="text" name="description" placeholder="Brief specification or pack details" />
+        </label>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="productModalCancel">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Product</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/formatters.js"></script>
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/pages_part1.js"></script>
+  <script src="/static/js/pages_part2.js"></script>
+  <script src="/static/js/pages_ops.js"></script>
+  <script src="/static/js/pages_decision.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

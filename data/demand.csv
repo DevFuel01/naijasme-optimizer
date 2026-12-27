@@ -1,0 +1,21 @@
+product_id,product_name,period,period_label,period_days,seasonality_factor,forecast_demand,generation_seed
+SKU-001,Rice (1kg),1,Week 1,7,0.96,123,42
+SKU-001,Rice (1kg),2,Week 2,7,1.0,120,42
+SKU-001,Rice (1kg),3,Week 3,7,1.03,134,42
+SKU-001,Rice (1kg),4,Week 4,7,1.12,146,42
+SKU-002,Vegetable Oil (1L),1,Week 1,7,0.96,67,42
+SKU-002,Vegetable Oil (1L),2,Week 2,7,1.0,72,42
+SKU-002,Vegetable Oil (1L),3,Week 3,7,1.03,80,42
+SKU-002,Vegetable Oil (1L),4,Week 4,7,1.12,85,42
+SKU-003,Sugar (1kg),1,Week 1,7,0.96,94,42
+SKU-003,Sugar (1kg),2,Week 2,7,1.0,94,42
+SKU-003,Sugar (1kg),3,Week 3,7,1.03,105,42
+SKU-003,Sugar (1kg),4,Week 4,7,1.12,113,42
+SKU-004,Milk (400g),1,Week 1,7,0.96,54,42
+SKU-004,Milk (400g),2,Week 2,7,1.0,59,42
+SKU-004,Milk (400g),3,Week 3,7,1.03,59,42
+SKU-004,Milk (400g),4,Week 4,7,1.12,60,42
+SKU-005,Spaghetti,1,Week 1,7,0.96,150,42
+SKU-005,Spaghetti,2,Week 2,7,1.0,148,42
+SKU-005,Spaghetti,3,Week 3,7,1.03,164,42
+SKU-005,Spaghetti,4,Week 4,7,1.12,172,42

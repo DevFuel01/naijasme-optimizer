@@ -1,0 +1,149 @@
+{
+  "generated_at_utc": "2026-12-27T14:20:28.084936+00:00",
+  "app_version": "1.0.0",
+  "seed": 42,
+  "runtime": {
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.22000-SP0",
+    "numpy": "2.4.2",
+    "scipy": "1.17.0",
+    "pandas": "3.1.1"
+  },
+  "pytest_exit_code": 0,
+  "pytest_passed": true,
+  "milp_is_optimal": true,
+  "milp_independent_verification": {
+    "passed": true,
+    "solver_status_valid": true,
+    "independent_objective": 3180827.1525999997,
+    "reported_objective": 3180827.1526,
+    "objective_discrepancy": 4.656612873077393e-10,
+    "checks": [
+      {
+        "name": "solver_status_check",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 0.0,
+        "details": "Solver/policy status is 'optimal' (acceptable: ['baseline_feasible', 'feasible_suboptimal', 'optimal'])."
+      },
+      {
+        "name": "independent_objective_recalculation",
+        "passed": true,
+        "max_violation": 4.656612873077393e-10,
+        "tolerance": 3.1808271525999996,
+        "details": "Independent Z = 3,180,827.1526, reported Z = 3,180,827.1526, |diff| = 4.66e-10 (tol 3.18e+00)."
+      },
+      {
+        "name": "inventory_balance_conservation",
+        "passed": true,
+        "max_violation": 1.1368683772161603e-13,
+        "tolerance": 1e-06,
+        "details": "Max period balance residual = 1.14e-13; max horizon flow conservation residual = 0.00e+00."
+      },
+      {
+        "name": "purchasing_budget_constraint",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max budget overshoot across 4 periods = NGN 0.00e+00."
+      },
+      {
+        "name": "storage_capacity_constraint",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max storage capacity overshoot across 4 periods = 0.00e+00 m^3."
+      },
+      {
+        "name": "supplier_max_and_moq_constraints",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max supplier upper-bound violation = 0.00e+00; max MOQ violation = 0.00e+00."
+      },
+      {
+        "name": "integrality_and_binarity",
+        "passed": true,
+        "max_violation": 1.1368683772161603e-13,
+        "tolerance": 1e-06,
+        "details": "Max integrality error: q=1.14e-13, I=7.11e-14, y binary error=0.00e+00."
+      },
+      {
+        "name": "variable_bounds_and_unmet_demand_limits",
+        "passed": true,
+        "max_violation": 7.105427357601002e-14,
+        "tolerance": 1e-06,
+        "details": "Max bound violations: q<0 (0.00e+00), I<0 (7.11e-14), u<0 (-0.00e+00), u>d (0.00e+00), I<I_min (0.00e+00)."
+      }
+    ],
+    "warnings": []
+  },
+  "baseline_independent_verification": {
+    "passed": true,
+    "solver_status_valid": true,
+    "independent_objective": 3925511.3916,
+    "reported_objective": 3925511.3915999997,
+    "objective_discrepancy": 4.656612873077393e-10,
+    "checks": [
+      {
+        "name": "solver_status_check",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 0.0,
+        "details": "Solver/policy status is 'baseline_feasible' (acceptable: ['baseline_feasible', 'feasible_suboptimal', 'optimal'])."
+      },
+      {
+        "name": "independent_objective_recalculation",
+        "passed": true,
+        "max_violation": 4.656612873077393e-10,
+        "tolerance": 3.9255113916,
+        "details": "Independent Z = 3,925,511.3916, reported Z = 3,925,511.3916, |diff| = 4.66e-10 (tol 3.93e+00)."
+      },
+      {
+        "name": "inventory_balance_conservation",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max period balance residual = 0.00e+00; max horizon flow conservation residual = 0.00e+00."
+      },
+      {
+        "name": "purchasing_budget_constraint",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max budget overshoot across 4 periods = NGN 0.00e+00."
+      },
+      {
+        "name": "storage_capacity_constraint",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max storage capacity overshoot across 4 periods = 0.00e+00 m^3."
+      },
+      {
+        "name": "supplier_max_and_moq_constraints",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max supplier upper-bound violation = 0.00e+00; max MOQ violation = 0.00e+00."
+      },
+      {
+        "name": "integrality_and_binarity",
+        "passed": true,
+        "max_violation": 0.0,
+        "tolerance": 1e-06,
+        "details": "Max integrality error: q=0.00e+00, I=0.00e+00, y binary error=0.00e+00."
+      },
+      {
+        "name": "variable_bounds_and_unmet_demand_limits",
+        "passed": true,
+        "max_violation": -0.0,
+        "tolerance": 1e-06,
+        "details": "Max bound violations: q<0 (-0.00e+00), I<0 (-0.00e+00), u<0 (0.00e+00), u>d (0.00e+00), I<I_min (0.00e+00)."
+      }
+    ],
+    "warnings": []
+  },
+  "baseline_comparison_summary": "MILP reduces total inventory cost by NGN 744,684.24 (18.97%) vs baseline. Fill rate change: +18.82 percentage points (81.18% baseline -> 100.00% MILP).",
+  "all_validations_passed": true
+}

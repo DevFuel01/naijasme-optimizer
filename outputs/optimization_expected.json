@@ -1,0 +1,1698 @@
+{
+  "optimization": {
+    "solver": {
+      "engine": "scipy.optimize.milp (HiGHS)",
+      "status": "optimal",
+      "raw_status_code": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "is_optimal": true,
+      "is_feasible": true,
+      "objective_value": 3180827.1525999997,
+      "solver_reported_objective": 3180827.1526,
+      "mip_rel_gap_target": 1e-06,
+      "mip_gap_achieved": 1.8992285215871388e-07,
+      "solve_time_ms": 726.064,
+      "num_variables": 80,
+      "num_constraints": 68,
+      "arrival_timing_mode": "same_period_receipt_v1",
+      "infeasibility_reasons": []
+    },
+    "decisions": {
+      "product_ids": [
+        "SKU-001",
+        "SKU-002",
+        "SKU-003",
+        "SKU-004",
+        "SKU-005"
+      ],
+      "product_names": [
+        "Rice (1kg)",
+        "Vegetable Oil (1L)",
+        "Sugar (1kg)",
+        "Milk (400g)",
+        "Spaghetti"
+      ],
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "purchase_quantities": [
+        [
+          198,
+          0,
+          134,
+          146
+        ],
+        [
+          42,
+          152,
+          0,
+          85
+        ],
+        [
+          153,
+          0,
+          105,
+          113
+        ],
+        [
+          36,
+          59,
+          119,
+          0
+        ],
+        [
+          95,
+          230,
+          82,
+          172
+        ]
+      ],
+      "ending_inventory": [
+        [
+          120,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          80,
+          0,
+          0
+        ],
+        [
+          94,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          60,
+          0
+        ],
+        [
+          0,
+          82,
+          0,
+          0
+        ]
+      ],
+      "unmet_demand": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "order_placed": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "schedule": [
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 1,
+        "beginning_inventory": 45,
+        "purchase_quantity": 198,
+        "order_placed": true,
+        "forecast_demand": 123.0,
+        "fulfilled_demand": 123.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 120,
+        "purchase_cost_ngn": 287100.0,
+        "ordering_cost_ngn": 5000.0,
+        "holding_cost_ngn": 734.136,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 2,
+        "beginning_inventory": 120,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 120.0,
+        "fulfilled_demand": 120.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 3,
+        "beginning_inventory": 0,
+        "purchase_quantity": 134,
+        "order_placed": true,
+        "forecast_demand": 134.0,
+        "fulfilled_demand": 134.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 194300.0,
+        "ordering_cost_ngn": 5000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 4,
+        "beginning_inventory": 0,
+        "purchase_quantity": 146,
+        "order_placed": true,
+        "forecast_demand": 146.0,
+        "fulfilled_demand": 146.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 211700.0,
+        "ordering_cost_ngn": 5000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 1,
+        "beginning_inventory": 25,
+        "purchase_quantity": 42,
+        "order_placed": true,
+        "forecast_demand": 67.0,
+        "fulfilled_demand": 67.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 109200.0,
+        "ordering_cost_ngn": 5500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 152,
+        "order_placed": true,
+        "forecast_demand": 72.0,
+        "fulfilled_demand": 72.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 80,
+        "purchase_cost_ngn": 395200.0,
+        "ordering_cost_ngn": 5500.0,
+        "holding_cost_ngn": 877.5920000000001,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 3,
+        "beginning_inventory": 80,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 80.0,
+        "fulfilled_demand": 80.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 4,
+        "beginning_inventory": 0,
+        "purchase_quantity": 85,
+        "order_placed": true,
+        "forecast_demand": 85.0,
+        "fulfilled_demand": 85.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 221000.0,
+        "ordering_cost_ngn": 5500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 1,
+        "beginning_inventory": 35,
+        "purchase_quantity": 153,
+        "order_placed": true,
+        "forecast_demand": 94.0,
+        "fulfilled_demand": 94.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 94,
+        "purchase_cost_ngn": 191250.0,
+        "ordering_cost_ngn": 4000.0,
+        "holding_cost_ngn": 495.75600000000003,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 2,
+        "beginning_inventory": 94,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 94.0,
+        "fulfilled_demand": 94.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 3,
+        "beginning_inventory": 0,
+        "purchase_quantity": 105,
+        "order_placed": true,
+        "forecast_demand": 105.0,
+        "fulfilled_demand": 105.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 131250.0,
+        "ordering_cost_ngn": 4000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 4,
+        "beginning_inventory": 0,
+        "purchase_quantity": 113,
+        "order_placed": true,
+        "forecast_demand": 113.0,
+        "fulfilled_demand": 113.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 141250.0,
+        "ordering_cost_ngn": 4000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 1,
+        "beginning_inventory": 18,
+        "purchase_quantity": 36,
+        "order_placed": true,
+        "forecast_demand": 54.0,
+        "fulfilled_demand": 54.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 122400.0,
+        "ordering_cost_ngn": 6000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 59,
+        "order_placed": true,
+        "forecast_demand": 59.0,
+        "fulfilled_demand": 59.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 200600.0,
+        "ordering_cost_ngn": 6000.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 3,
+        "beginning_inventory": 0,
+        "purchase_quantity": 119,
+        "order_placed": true,
+        "forecast_demand": 59.0,
+        "fulfilled_demand": 59.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 60,
+        "purchase_cost_ngn": 404600.0,
+        "ordering_cost_ngn": 6000.0,
+        "holding_cost_ngn": 938.958,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 4,
+        "beginning_inventory": 60,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 60.0,
+        "fulfilled_demand": 60.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 1,
+        "beginning_inventory": 55,
+        "purchase_quantity": 95,
+        "order_placed": true,
+        "forecast_demand": 150.0,
+        "fulfilled_demand": 150.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 80750.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 230,
+        "order_placed": true,
+        "forecast_demand": 148.0,
+        "fulfilled_demand": 148.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 82,
+        "purchase_cost_ngn": 195500.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 280.7106,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 3,
+        "beginning_inventory": 82,
+        "purchase_quantity": 82,
+        "order_placed": true,
+        "forecast_demand": 164.0,
+        "fulfilled_demand": 164.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 69700.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 4,
+        "beginning_inventory": 0,
+        "purchase_quantity": 172,
+        "order_placed": true,
+        "forecast_demand": 172.0,
+        "fulfilled_demand": 172.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 146200.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 0.0
+      }
+    ],
+    "metrics": {
+      "costs": {
+        "purchase_expenditure": 3102000.0,
+        "ordering_cost": 75500.0,
+        "holding_cost": 3327.1526,
+        "unmet_demand_cost": 0.0,
+        "inventory_operating_cost": 78827.1526,
+        "total_inventory_cost": 3180827.1526,
+        "objective_function_value": 3180827.1526
+      },
+      "service_and_demand": {
+        "total_demand_units": 2099.0,
+        "fulfilled_units": 2099.0,
+        "stockout_units": 0.0,
+        "fill_rate_pct": 100.0,
+        "fill_rate_status": "defined",
+        "metric_note": "Fill Rate is Type-2 unit demand fulfillment (%), distinct from Cycle Service Level (alpha).",
+        "stockout_events": 0,
+        "total_sku_periods": 20,
+        "stockout_frequency_pct": 0.0
+      },
+      "purchasing_and_resources": {
+        "total_purchased_units": 1921.0,
+        "total_orders_placed": 16,
+        "total_available_budget": 3200000.0,
+        "total_remaining_budget": 98000.0,
+        "budget_utilization_pct": 96.9375,
+        "budget_utilization_status": "defined",
+        "budget_utilization_by_period": [
+          {
+            "period": 1,
+            "spend_ngn": 790700.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 9300.0,
+            "utilization_pct": 98.8375,
+            "status": "defined"
+          },
+          {
+            "period": 2,
+            "spend_ngn": 791300.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 8700.0,
+            "utilization_pct": 98.91250000000001,
+            "status": "defined"
+          },
+          {
+            "period": 3,
+            "spend_ngn": 799850.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 150.0,
+            "utilization_pct": 99.98125,
+            "status": "defined"
+          },
+          {
+            "period": 4,
+            "spend_ngn": 720150.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 79850.0,
+            "utilization_pct": 90.01875,
+            "status": "defined"
+          }
+        ],
+        "peak_storage_utilization_pct": 28.96666666666667,
+        "mean_storage_utilization_pct": 16.762500000000003,
+        "storage_utilization_by_period": [
+          {
+            "period": 1,
+            "used_m3": 0.3476,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.8523999999999999,
+            "utilization_pct": 28.96666666666667,
+            "status": "defined"
+          },
+          {
+            "period": 2,
+            "used_m3": 0.325,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.875,
+            "utilization_pct": 27.083333333333336,
+            "status": "defined"
+          },
+          {
+            "period": 3,
+            "used_m3": 0.132,
+            "capacity_m3": 1.2,
+            "remaining_m3": 1.068,
+            "utilization_pct": 11.000000000000002,
+            "status": "defined"
+          },
+          {
+            "period": 4,
+            "used_m3": 0.0,
+            "capacity_m3": 1.2,
+            "remaining_m3": 1.2,
+            "utilization_pct": 0.0,
+            "status": "defined"
+          }
+        ]
+      },
+      "efficiency": {
+        "cogs": 3383950.0,
+        "initial_inventory_valuation": 281950.0,
+        "ending_inventory_valuation": 0.0,
+        "average_inventory_value": 228543.75,
+        "inventory_turnover": 14.8065742335986,
+        "inventory_turnover_annualized": 193.01427125941032,
+        "inventory_turnover_status": "defined",
+        "horizon_days": 28.0
+      },
+      "per_product": [
+        {
+          "product_id": "SKU-001",
+          "product_name": "Rice (1kg)",
+          "total_demand": 523.0,
+          "total_purchased": 478.0,
+          "orders_placed": 3,
+          "fulfilled_units": 523.0,
+          "unmet_demand": 0.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 100.0,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 693100.0,
+          "ordering_cost": 15000.0,
+          "holding_cost": 734.136,
+          "unmet_demand_cost": 0.0,
+          "total_cost": 708834.1359999999
+        },
+        {
+          "product_id": "SKU-002",
+          "product_name": "Vegetable Oil (1L)",
+          "total_demand": 304.0,
+          "total_purchased": 279.0,
+          "orders_placed": 3,
+          "fulfilled_units": 304.0,
+          "unmet_demand": 0.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 100.0,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 725400.0,
+          "ordering_cost": 16500.0,
+          "holding_cost": 877.5920000000001,
+          "unmet_demand_cost": 0.0,
+          "total_cost": 742777.592
+        },
+        {
+          "product_id": "SKU-003",
+          "product_name": "Sugar (1kg)",
+          "total_demand": 406.0,
+          "total_purchased": 371.0,
+          "orders_placed": 3,
+          "fulfilled_units": 406.0,
+          "unmet_demand": 0.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 100.0,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 463750.0,
+          "ordering_cost": 12000.0,
+          "holding_cost": 495.75600000000003,
+          "unmet_demand_cost": 0.0,
+          "total_cost": 476245.756
+        },
+        {
+          "product_id": "SKU-004",
+          "product_name": "Milk (400g)",
+          "total_demand": 232.0,
+          "total_purchased": 214.0,
+          "orders_placed": 3,
+          "fulfilled_units": 232.0,
+          "unmet_demand": 0.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 100.0,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 727600.0,
+          "ordering_cost": 18000.0,
+          "holding_cost": 938.958,
+          "unmet_demand_cost": 0.0,
+          "total_cost": 746538.958
+        },
+        {
+          "product_id": "SKU-005",
+          "product_name": "Spaghetti",
+          "total_demand": 634.0,
+          "total_purchased": 579.0,
+          "orders_placed": 4,
+          "fulfilled_units": 634.0,
+          "unmet_demand": 0.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 100.0,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 492150.0,
+          "ordering_cost": 14000.0,
+          "holding_cost": 280.7106,
+          "unmet_demand_cost": 0.0,
+          "total_cost": 506430.7106
+        }
+      ]
+    },
+    "binding_constraints": {
+      "active_constraint_types": [
+        "Budget"
+      ],
+      "budget_binding_periods": [
+        {
+          "period": 3,
+          "spend_ngn": 799850.0,
+          "budget_ngn": 800000.0,
+          "slack_ngn": 150.0,
+          "utilization_pct": 99.98
+        }
+      ],
+      "storage_binding_periods": [],
+      "supplier_max_binding": [],
+      "moq_binding": [],
+      "explanations": [
+        "Purchasing budget binds in Period(s) [3] (slack too small to fund another unit of the lowest-priced SKU; expanding B[t] here would reduce shortages or setup fees).",
+        "Shared warehouse storage capacity has available headroom across all periods."
+      ]
+    },
+    "verification": {
+      "passed": true,
+      "solver_status_valid": true,
+      "independent_objective": 3180827.1525999997,
+      "reported_objective": 3180827.1526,
+      "objective_discrepancy": 4.656612873077393e-10,
+      "checks": [
+        {
+          "name": "solver_status_check",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 0.0,
+          "details": "Solver/policy status is 'optimal' (acceptable: ['baseline_feasible', 'feasible_suboptimal', 'optimal'])."
+        },
+        {
+          "name": "independent_objective_recalculation",
+          "passed": true,
+          "max_violation": 4.656612873077393e-10,
+          "tolerance": 3.1808271525999996,
+          "details": "Independent Z = 3,180,827.1526, reported Z = 3,180,827.1526, |diff| = 4.66e-10 (tol 3.18e+00)."
+        },
+        {
+          "name": "inventory_balance_conservation",
+          "passed": true,
+          "max_violation": 1.1368683772161603e-13,
+          "tolerance": 1e-06,
+          "details": "Max period balance residual = 1.14e-13; max horizon flow conservation residual = 0.00e+00."
+        },
+        {
+          "name": "purchasing_budget_constraint",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max budget overshoot across 4 periods = NGN 0.00e+00."
+        },
+        {
+          "name": "storage_capacity_constraint",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max storage capacity overshoot across 4 periods = 0.00e+00 m^3."
+        },
+        {
+          "name": "supplier_max_and_moq_constraints",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max supplier upper-bound violation = 0.00e+00; max MOQ violation = 0.00e+00."
+        },
+        {
+          "name": "integrality_and_binarity",
+          "passed": true,
+          "max_violation": 1.1368683772161603e-13,
+          "tolerance": 1e-06,
+          "details": "Max integrality error: q=1.14e-13, I=7.11e-14, y binary error=0.00e+00."
+        },
+        {
+          "name": "variable_bounds_and_unmet_demand_limits",
+          "passed": true,
+          "max_violation": 7.105427357601002e-14,
+          "tolerance": 1e-06,
+          "details": "Max bound violations: q<0 (0.00e+00), I<0 (7.11e-14), u<0 (-0.00e+00), u>d (0.00e+00), I<I_min (0.00e+00)."
+        }
+      ],
+      "warnings": []
+    },
+    "warnings": [],
+    "explanation": "HiGHS proved MILP optimality in 726.06 ms across 5 products and 4 periods (80 variables, 68 linear constraints), and all 8 independent verification checks passed. Minimum total inventory cost Z* = NGN 3,180,827.15 (purchase expenditure NGN 3,102,000.00 + inventory operating costs NGN 78,827.15). Achieved fill rate = 100.00%, budget utilization = 96.94%. Replenishment q[i,t] is modeled as received within period t; supplier lead-time exposure is captured separately via ROP and Safety Stock."
+  },
+  "baseline": {
+    "policy_name": "Conventional Fixed-Quantity (s, Q) Policy",
+    "policy_rules": {
+      "order_quantity_rule": "Classical integer EOQ clamped to [MOQ, Max Supplier Qty]",
+      "reorder_trigger_rule": "Order when starting inventory <= max(ceil(ROP), ceil(period_demand))",
+      "service_level_alpha": 0.95,
+      "priority_rule": "Ascending days-of-cover (I[i,t-1] / avg_daily_demand[i]), tie-break by product_id"
+    },
+    "policy_parameters": [
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "avg_daily_demand": 18.0,
+        "annual_demand": 6570.0,
+        "annual_holding_cost": 319.0,
+        "eoq_exact": 453.82387867174265,
+        "eoq_integer": 454,
+        "fixed_order_quantity_Q": 300,
+        "reorder_point_rop": 106,
+        "period_demand_trigger": 126,
+        "reorder_trigger_s": 126,
+        "safety_stock_exact": 33.10204070610515,
+        "safety_stock_formula": "variable_demand_and_variable_lead_time"
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "avg_daily_demand": 11.0,
+        "annual_demand": 4015.0,
+        "annual_holding_cost": 572.0,
+        "eoq_exact": 277.86964292908726,
+        "eoq_integer": 278,
+        "fixed_order_quantity_Q": 200,
+        "reorder_point_rop": 85,
+        "period_demand_trigger": 77,
+        "reorder_trigger_s": 85,
+        "safety_stock_exact": 29.29733197429025,
+        "safety_stock_formula": "variable_demand_and_variable_lead_time"
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "avg_daily_demand": 14.0,
+        "annual_demand": 5110.0,
+        "annual_holding_cost": 275.0,
+        "eoq_exact": 385.55744767096047,
+        "eoq_integer": 386,
+        "fixed_order_quantity_Q": 250,
+        "reorder_point_rop": 63,
+        "period_demand_trigger": 98,
+        "reorder_trigger_s": 98,
+        "safety_stock_exact": 20.94784219960937,
+        "safety_stock_formula": "variable_demand_and_variable_lead_time"
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "avg_daily_demand": 8.0,
+        "annual_demand": 2920.0,
+        "annual_holding_cost": 816.0,
+        "eoq_exact": 207.22252886833573,
+        "eoq_integer": 207,
+        "fixed_order_quantity_Q": 150,
+        "reorder_point_rop": 70,
+        "period_demand_trigger": 56,
+        "reorder_trigger_s": 70,
+        "safety_stock_exact": 21.979577774909075,
+        "safety_stock_formula": "variable_demand_and_variable_lead_time"
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "avg_daily_demand": 22.0,
+        "annual_demand": 8030.0,
+        "annual_holding_cost": 178.5,
+        "eoq_exact": 561.1612609440479,
+        "eoq_integer": 561,
+        "fixed_order_quantity_Q": 350,
+        "reorder_point_rop": 96,
+        "period_demand_trigger": 154,
+        "reorder_trigger_s": 154,
+        "safety_stock_exact": 29.785478912255662,
+        "safety_stock_formula": "variable_demand_and_variable_lead_time"
+      }
+    ],
+    "decisions": {
+      "product_ids": [
+        "SKU-001",
+        "SKU-002",
+        "SKU-003",
+        "SKU-004",
+        "SKU-005"
+      ],
+      "product_names": [
+        "Rice (1kg)",
+        "Vegetable Oil (1L)",
+        "Sugar (1kg)",
+        "Milk (400g)",
+        "Spaghetti"
+      ],
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "purchase_quantities": [
+        [
+          0,
+          300,
+          0,
+          200
+        ],
+        [
+          111,
+          0,
+          200,
+          0
+        ],
+        [
+          0,
+          250,
+          0,
+          0
+        ],
+        [
+          150,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          61,
+          329,
+          0
+        ]
+      ],
+      "ending_inventory": [
+        [
+          0,
+          180,
+          46,
+          100
+        ],
+        [
+          69,
+          0,
+          120,
+          35
+        ],
+        [
+          0,
+          156,
+          51,
+          0
+        ],
+        [
+          114,
+          55,
+          0,
+          90
+        ],
+        [
+          0,
+          0,
+          165,
+          0
+        ]
+      ],
+      "unmet_demand": [
+        [
+          78.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.0,
+          0.0,
+          0.0
+        ],
+        [
+          59.0,
+          0.0,
+          0.0,
+          62.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0,
+          0.0
+        ],
+        [
+          95.0,
+          87.0,
+          0.0,
+          7.0
+        ]
+      ],
+      "order_placed": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "schedule": [
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 1,
+        "beginning_inventory": 45,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 123.0,
+        "realized_demand": 123.0,
+        "fulfilled_demand": 45.0,
+        "unmet_demand": 78.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 187200.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 1,
+        "beginning_inventory": 25,
+        "purchase_quantity": 111,
+        "order_placed": true,
+        "forecast_demand": 67.0,
+        "realized_demand": 67.0,
+        "fulfilled_demand": 67.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 69,
+        "purchase_cost_ngn": 288600.0,
+        "ordering_cost_ngn": 5500.0,
+        "holding_cost_ngn": 756.9231000000001,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 1,
+        "beginning_inventory": 35,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 94.0,
+        "realized_demand": 94.0,
+        "fulfilled_demand": 35.0,
+        "unmet_demand": 59.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 97350.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 1,
+        "beginning_inventory": 18,
+        "purchase_quantity": 150,
+        "order_placed": true,
+        "forecast_demand": 54.0,
+        "realized_demand": 54.0,
+        "fulfilled_demand": 54.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 114,
+        "purchase_cost_ngn": 510000.0,
+        "ordering_cost_ngn": 6000.0,
+        "holding_cost_ngn": 1784.0202,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 1,
+        "beginning_inventory": 55,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 150.0,
+        "realized_demand": 150.0,
+        "fulfilled_demand": 55.0,
+        "unmet_demand": 95.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 128250.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 300,
+        "order_placed": true,
+        "forecast_demand": 120.0,
+        "realized_demand": 120.0,
+        "fulfilled_demand": 120.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 180,
+        "purchase_cost_ngn": 435000.0,
+        "ordering_cost_ngn": 5000.0,
+        "holding_cost_ngn": 1101.204,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 2,
+        "beginning_inventory": 69,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 72.0,
+        "realized_demand": 72.0,
+        "fulfilled_demand": 69.0,
+        "unmet_demand": 3.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 10950.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 250,
+        "order_placed": true,
+        "forecast_demand": 94.0,
+        "realized_demand": 94.0,
+        "fulfilled_demand": 94.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 156,
+        "purchase_cost_ngn": 312500.0,
+        "ordering_cost_ngn": 4000.0,
+        "holding_cost_ngn": 822.744,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 2,
+        "beginning_inventory": 114,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 59.0,
+        "realized_demand": 59.0,
+        "fulfilled_demand": 59.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 55,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 860.7115,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 2,
+        "beginning_inventory": 0,
+        "purchase_quantity": 61,
+        "order_placed": true,
+        "forecast_demand": 148.0,
+        "realized_demand": 148.0,
+        "fulfilled_demand": 61.0,
+        "unmet_demand": 87.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 51850.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 117450.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 3,
+        "beginning_inventory": 180,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 134.0,
+        "realized_demand": 134.0,
+        "fulfilled_demand": 134.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 46,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 281.4188,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 3,
+        "beginning_inventory": 0,
+        "purchase_quantity": 200,
+        "order_placed": true,
+        "forecast_demand": 80.0,
+        "realized_demand": 80.0,
+        "fulfilled_demand": 80.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 120,
+        "purchase_cost_ngn": 520000.0,
+        "ordering_cost_ngn": 5500.0,
+        "holding_cost_ngn": 1316.3880000000001,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 3,
+        "beginning_inventory": 156,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 105.0,
+        "realized_demand": 105.0,
+        "fulfilled_demand": 105.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 51,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 268.974,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 3,
+        "beginning_inventory": 55,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 59.0,
+        "realized_demand": 59.0,
+        "fulfilled_demand": 55.0,
+        "unmet_demand": 4.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 20800.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 3,
+        "beginning_inventory": 0,
+        "purchase_quantity": 329,
+        "order_placed": true,
+        "forecast_demand": 164.0,
+        "realized_demand": 164.0,
+        "fulfilled_demand": 164.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 165,
+        "purchase_cost_ngn": 279650.0,
+        "ordering_cost_ngn": 3500.0,
+        "holding_cost_ngn": 564.8444999999999,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-001",
+        "product_name": "Rice (1kg)",
+        "period": 4,
+        "beginning_inventory": 46,
+        "purchase_quantity": 200,
+        "order_placed": true,
+        "forecast_demand": 146.0,
+        "realized_demand": 146.0,
+        "fulfilled_demand": 146.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 100,
+        "purchase_cost_ngn": 290000.0,
+        "ordering_cost_ngn": 5000.0,
+        "holding_cost_ngn": 611.78,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-002",
+        "product_name": "Vegetable Oil (1L)",
+        "period": 4,
+        "beginning_inventory": 120,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 85.0,
+        "realized_demand": 85.0,
+        "fulfilled_demand": 85.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 35,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 383.9465,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-003",
+        "product_name": "Sugar (1kg)",
+        "period": 4,
+        "beginning_inventory": 51,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 113.0,
+        "realized_demand": 113.0,
+        "fulfilled_demand": 51.0,
+        "unmet_demand": 62.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 102300.0
+      },
+      {
+        "product_id": "SKU-004",
+        "product_name": "Milk (400g)",
+        "period": 4,
+        "beginning_inventory": 0,
+        "purchase_quantity": 150,
+        "order_placed": true,
+        "forecast_demand": 60.0,
+        "realized_demand": 60.0,
+        "fulfilled_demand": 60.0,
+        "unmet_demand": 0.0,
+        "ending_inventory": 90,
+        "purchase_cost_ngn": 510000.0,
+        "ordering_cost_ngn": 6000.0,
+        "holding_cost_ngn": 1408.4370000000001,
+        "shortage_cost_ngn": 0.0
+      },
+      {
+        "product_id": "SKU-005",
+        "product_name": "Spaghetti",
+        "period": 4,
+        "beginning_inventory": 165,
+        "purchase_quantity": 0,
+        "order_placed": false,
+        "forecast_demand": 172.0,
+        "realized_demand": 172.0,
+        "fulfilled_demand": 165.0,
+        "unmet_demand": 7.0,
+        "ending_inventory": 0,
+        "purchase_cost_ngn": 0.0,
+        "ordering_cost_ngn": 0.0,
+        "holding_cost_ngn": 0.0,
+        "shortage_cost_ngn": 9450.0
+      }
+    ],
+    "metrics": {
+      "costs": {
+        "purchase_expenditure": 3197600.0,
+        "ordering_cost": 44000.0,
+        "holding_cost": 10161.391599999999,
+        "unmet_demand_cost": 673750.0,
+        "inventory_operating_cost": 727911.3916,
+        "total_inventory_cost": 3925511.3915999997,
+        "objective_function_value": 3925511.3915999997
+      },
+      "service_and_demand": {
+        "total_demand_units": 2099.0,
+        "fulfilled_units": 1704.0,
+        "stockout_units": 395.0,
+        "fill_rate_pct": 81.18151500714626,
+        "fill_rate_status": "defined",
+        "metric_note": "Fill Rate is Type-2 unit demand fulfillment (%), distinct from Cycle Service Level (alpha).",
+        "stockout_events": 8,
+        "total_sku_periods": 20,
+        "stockout_frequency_pct": 40.0
+      },
+      "purchasing_and_resources": {
+        "total_purchased_units": 1751.0,
+        "total_orders_placed": 9,
+        "total_available_budget": 3200000.0,
+        "total_remaining_budget": 2400.0,
+        "budget_utilization_pct": 99.925,
+        "budget_utilization_status": "defined",
+        "budget_utilization_by_period": [
+          {
+            "period": 1,
+            "spend_ngn": 798600.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 1400.0,
+            "utilization_pct": 99.825,
+            "status": "defined"
+          },
+          {
+            "period": 2,
+            "spend_ngn": 799350.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 650.0,
+            "utilization_pct": 99.91875,
+            "status": "defined"
+          },
+          {
+            "period": 3,
+            "spend_ngn": 799650.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 350.0,
+            "utilization_pct": 99.95625,
+            "status": "defined"
+          },
+          {
+            "period": 4,
+            "spend_ngn": 800000.0,
+            "budget_ngn": 800000.0,
+            "remaining_ngn": 0.0,
+            "utilization_pct": 100.0,
+            "status": "defined"
+          }
+        ],
+        "peak_storage_utilization_pct": 62.22500000000001,
+        "mean_storage_utilization_pct": 45.72708333333334,
+        "storage_utilization_by_period": [
+          {
+            "period": 1,
+            "used_m3": 0.35430000000000006,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.8456999999999999,
+            "utilization_pct": 29.525000000000006,
+            "status": "defined"
+          },
+          {
+            "period": 2,
+            "used_m3": 0.6634,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.5366,
+            "utilization_pct": 55.28333333333334,
+            "status": "defined"
+          },
+          {
+            "period": 3,
+            "used_m3": 0.7467,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.4532999999999999,
+            "utilization_pct": 62.22500000000001,
+            "status": "defined"
+          },
+          {
+            "period": 4,
+            "used_m3": 0.4305,
+            "capacity_m3": 1.2,
+            "remaining_m3": 0.7695,
+            "utilization_pct": 35.875,
+            "status": "defined"
+          }
+        ]
+      },
+      "efficiency": {
+        "cogs": 2937550.0,
+        "initial_inventory_valuation": 281950.0,
+        "ending_inventory_valuation": 542000.0,
+        "average_inventory_value": 551168.75,
+        "inventory_turnover": 5.329674441811151,
+        "inventory_turnover_annualized": 69.47611325932394,
+        "inventory_turnover_status": "defined",
+        "horizon_days": 28.0
+      },
+      "per_product": [
+        {
+          "product_id": "SKU-001",
+          "product_name": "Rice (1kg)",
+          "total_demand": 523.0,
+          "total_purchased": 500.0,
+          "orders_placed": 2,
+          "fulfilled_units": 445.0,
+          "unmet_demand": 78.0,
+          "ending_inventory_final": 100.0,
+          "fill_rate_pct": 85.08604206500956,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 725000.0,
+          "ordering_cost": 10000.0,
+          "holding_cost": 1994.4027999999998,
+          "unmet_demand_cost": 187200.0,
+          "total_cost": 924194.4028
+        },
+        {
+          "product_id": "SKU-002",
+          "product_name": "Vegetable Oil (1L)",
+          "total_demand": 304.0,
+          "total_purchased": 311.0,
+          "orders_placed": 2,
+          "fulfilled_units": 301.0,
+          "unmet_demand": 3.0,
+          "ending_inventory_final": 35.0,
+          "fill_rate_pct": 99.01315789473685,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 808600.0,
+          "ordering_cost": 11000.0,
+          "holding_cost": 2457.2576000000004,
+          "unmet_demand_cost": 10950.0,
+          "total_cost": 833007.2576
+        },
+        {
+          "product_id": "SKU-003",
+          "product_name": "Sugar (1kg)",
+          "total_demand": 406.0,
+          "total_purchased": 250.0,
+          "orders_placed": 1,
+          "fulfilled_units": 285.0,
+          "unmet_demand": 121.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 70.19704433497537,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 312500.0,
+          "ordering_cost": 4000.0,
+          "holding_cost": 1091.718,
+          "unmet_demand_cost": 199650.0,
+          "total_cost": 517241.718
+        },
+        {
+          "product_id": "SKU-004",
+          "product_name": "Milk (400g)",
+          "total_demand": 232.0,
+          "total_purchased": 300.0,
+          "orders_placed": 2,
+          "fulfilled_units": 228.0,
+          "unmet_demand": 4.0,
+          "ending_inventory_final": 90.0,
+          "fill_rate_pct": 98.27586206896551,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 1020000.0,
+          "ordering_cost": 12000.0,
+          "holding_cost": 4053.1687,
+          "unmet_demand_cost": 20800.0,
+          "total_cost": 1056853.1687
+        },
+        {
+          "product_id": "SKU-005",
+          "product_name": "Spaghetti",
+          "total_demand": 634.0,
+          "total_purchased": 390.0,
+          "orders_placed": 2,
+          "fulfilled_units": 445.0,
+          "unmet_demand": 189.0,
+          "ending_inventory_final": 0.0,
+          "fill_rate_pct": 70.18927444794953,
+          "fill_rate_status": "defined",
+          "purchase_expenditure": 331500.0,
+          "ordering_cost": 7000.0,
+          "holding_cost": 564.8444999999999,
+          "unmet_demand_cost": 255150.0,
+          "total_cost": 594214.8445
+        }
+      ]
+    },
+    "verification": {
+      "passed": true,
+      "solver_status_valid": true,
+      "independent_objective": 3925511.3916,
+      "reported_objective": 3925511.3915999997,
+      "objective_discrepancy": 4.656612873077393e-10,
+      "checks": [
+        {
+          "name": "solver_status_check",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 0.0,
+          "details": "Solver/policy status is 'baseline_feasible' (acceptable: ['baseline_feasible', 'feasible_suboptimal', 'optimal'])."
+        },
+        {
+          "name": "independent_objective_recalculation",
+          "passed": true,
+          "max_violation": 4.656612873077393e-10,
+          "tolerance": 3.9255113916,
+          "details": "Independent Z = 3,925,511.3916, reported Z = 3,925,511.3916, |diff| = 4.66e-10 (tol 3.93e+00)."
+        },
+        {
+          "name": "inventory_balance_conservation",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max period balance residual = 0.00e+00; max horizon flow conservation residual = 0.00e+00."
+        },
+        {
+          "name": "purchasing_budget_constraint",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max budget overshoot across 4 periods = NGN 0.00e+00."
+        },
+        {
+          "name": "storage_capacity_constraint",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max storage capacity overshoot across 4 periods = 0.00e+00 m^3."
+        },
+        {
+          "name": "supplier_max_and_moq_constraints",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max supplier upper-bound violation = 0.00e+00; max MOQ violation = 0.00e+00."
+        },
+        {
+          "name": "integrality_and_binarity",
+          "passed": true,
+          "max_violation": 0.0,
+          "tolerance": 1e-06,
+          "details": "Max integrality error: q=0.00e+00, I=0.00e+00, y binary error=0.00e+00."
+        },
+        {
+          "name": "variable_bounds_and_unmet_demand_limits",
+          "passed": true,
+          "max_violation": -0.0,
+          "tolerance": 1e-06,
+          "details": "Max bound violations: q<0 (-0.00e+00), I<0 (-0.00e+00), u<0 (0.00e+00), u>d (0.00e+00), I<I_min (0.00e+00)."
+        }
+      ],
+      "warnings": []
+    },
+    "warnings": [],
+    "explanation": "Conventional single-SKU (s, Q) fixed-quantity baseline policy (EOQ clamped to [MOQ, M], reorder trigger s = max(ROP at 95.0% CSL, 1-period demand), lowest days-of-cover priority under shared budget/storage) achieved total inventory cost NGN 3,925,511.39 and fill rate 81.18%."
+  },
+  "comparison": {
+    "comparable": true,
+    "metrics_comparison": {
+      "total_inventory_cost": {
+        "optimized": 3180827.1526,
+        "baseline": 3925511.3915999997,
+        "absolute_diff": -744684.2389999996,
+        "percentage_diff": -18.97037518712877,
+        "status": "defined"
+      },
+      "inventory_operating_cost": {
+        "optimized": 78827.1526,
+        "baseline": 727911.3916,
+        "absolute_diff": -649084.239,
+        "percentage_diff": -89.1707763459049,
+        "status": "defined"
+      },
+      "purchase_expenditure": {
+        "optimized": 3102000.0,
+        "baseline": 3197600.0,
+        "absolute_diff": -95600.0,
+        "percentage_diff": -2.9897423067300477,
+        "status": "defined"
+      },
+      "holding_cost": {
+        "optimized": 3327.1526,
+        "baseline": 10161.391599999999,
+        "absolute_diff": -6834.239,
+        "percentage_diff": -67.25691981007799,
+        "status": "defined"
+      },
+      "ordering_cost": {
+        "optimized": 75500.0,
+        "baseline": 44000.0,
+        "absolute_diff": 31500.0,
+        "percentage_diff": 71.5909090909091,
+        "status": "defined"
+      },
+      "unmet_demand_cost": {
+        "optimized": 0.0,
+        "baseline": 673750.0,
+        "absolute_diff": -673750.0,
+        "percentage_diff": -100.0,
+        "status": "defined"
+      },
+      "fill_rate_pct": {
+        "optimized": 100.0,
+        "baseline": 81.18151500714626,
+        "absolute_diff": 18.81848499285374,
+        "percentage_diff": 23.18075117370892,
+        "status": "defined"
+      },
+      "stockout_units": {
+        "optimized": 0.0,
+        "baseline": 395.0,
+        "absolute_diff": -395.0,
+        "percentage_diff": -100.0,
+        "status": "defined"
+      },
+      "inventory_turnover": {
+        "optimized": 14.8065742335986,
+        "baseline": 5.329674441811151,
+        "absolute_diff": 9.47689979178745,
+        "percentage_diff": 177.81385889992507,
+        "status": "defined"
+      },
+      "budget_utilization_pct": {
+        "optimized": 96.9375,
+        "baseline": 99.925,
+        "absolute_diff": -2.987499999999997,
+        "percentage_diff": -2.989742306730045,
+        "status": "defined"
+      }
+    },
+    "summary": "MILP reduces total inventory cost by NGN 744,684.24 (18.97%) vs baseline. Fill rate change: +18.82 percentage points (81.18% baseline -> 100.00% MILP)."
+  }
+}
